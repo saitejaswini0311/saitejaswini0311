@@ -1,9 +1,14 @@
 
 <div align="center">
 
-# Hi 👋, I'm Edara Sai Tejaswini
+# EDARA SAI TEJASWINI
 
-### 💻 Computer Science Undergraduate | Full Stack Developer | AI & ML Enthusiast
+<img
+  src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&height=60&lines=Full+Stack+Developer"
+  alt="Full Stack Developer Typing Animation"
+/>
+
+<br/>
 
 🎓 **B.Tech in Computer Science and Engineering (2023–2027)**  
 🏫 **SRM University, Andhra Pradesh**
@@ -138,20 +143,6 @@
   src="https://streak-stats.demolab.com?user=saitejaswini0311&theme=radical&hide_border=true"
   width="75%"
   alt="GitHub Contribution Streak"
-/>
-
-</div>
-
----
-
-## 📈 GitHub Contribution Graph
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=saitejaswini0311&theme=react-dark&hide_border=true&color=FF1493&line=BE93C5&point=FF1493"
-  width="100%"
-  alt="GitHub Activity Graph"
 />
 
 </div>
