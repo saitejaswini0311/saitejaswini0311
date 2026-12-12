@@ -42,13 +42,13 @@
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science undergraduate at **SRM University, Andhra Pradesh (2023–2027)**.
-- 💻 Passionate about **Software Engineering, Artificial Intelligence, Machine Learning, and Full Stack Development**.
+- 💻 Passionate about **Software Engineering, Artificial Intelligence, and Full Stack Development**.
 - 🚀 Building applications using **Python, Java, React.js, Flask, HTML, CSS, and JavaScript**.
 - 🔬 Worked on an **AI-Powered Multimodal Assistance Tool** integrating Speech-to-Text, translation, NLP, and LLMs.
 - 🌐 Exploring **Edge Computing, IoT, Cloud Computing, and intelligent resource management**.
 - 📚 Strengthening problem-solving skills through **Data Structures and Algorithms**.
 - ☁️ Familiar with **Git, GitHub, Vercel, and application deployment**.
-- 🎯 Aspiring **Software Engineer | Full Stack Developer | AI Engineer**.
+- 🎯 Aspiring **Software Engineer | Full Stack Developer **.
 
 ---
 
