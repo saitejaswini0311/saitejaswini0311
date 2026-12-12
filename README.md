@@ -5,7 +5,7 @@
 
 <img
   src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&height=60&lines=Full+Stack+Developer"
-  alt="Full Stack Developer Typing Animation"
+  alt="AI and Full Stack Developer Typing Animation"
 />
 
 <br/>
