@@ -17,15 +17,12 @@
 <a href="https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/">
 <img src="https://img.shields.io/badge/LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-
 <a href="mailto:edarasaitejaswini@gmail.com">
 <img src="https://img.shields.io/badge/Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 <a href="https://github.com/saitejaswini0311">
 <img src="https://img.shields.io/badge/GitHub-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
 <a href="https://leetcode.com/u/Tejaswini_edara/">
 <img src="https://img.shields.io/badge/LeetCode-FF1493?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
 </a>
@@ -53,11 +50,8 @@
 |---|---|---|
 | 🍽️ [Recipe Finder](https://github.com/saitejaswini0311/Recipe-Finder) | Full-stack recipe discovery application featuring recipe categories, user authentication, and favorites. [Live Demo](https://recipe-finder-rouge-xi.vercel.app) | Python, Flask, SQLite, HTML, CSS, JavaScript, Vercel |
 | 🩸 [Medicine & Blood Donation Finder](https://github.com/saitejaswini0311/medicine) | Web application helping users find blood donors, check availability, and manage donation requests. | JavaScript, Full Stack Development |
-| 🤖 AI-Powered Multimodal Assistance Tool | Application integrating Speech-to-Text, Translation APIs, NLP, and LLMs to generate summaries and structured reports. | Python, NLP, LLMs, APIs |
-| 🌐 STEM Edge Computing Framework | IoT-based framework for multisensor processing, sensor fusion, security analysis, classification, and adaptive scheduling. | Java, iFogSim, IoT |
-| 🛡️ Real-Time Intrusion Detection System | Security-focused application exploring the identification and monitoring of suspicious network activity. | Cybersecurity, Software Development |
-| 🏦 Rural Banking System | Digital banking application exploring banking workflows and user-facing functionality. | Software Development |
-| 🖥️ Multi-threaded Proxy Server | Networking application exploring concurrent client-server communication. | Computer Networks, Multithreading |
+| 🛡️ [Real-Time Intrusion Detection System](https://github.com/saitejaswini0311/REPLACE-WITH-INTRUSION-REPO) | Security-focused application for monitoring suspicious network activity and identifying potential threats. | Cybersecurity, Software Development |
+| 🏦 [Rural Banking System](https://github.com/saitejaswini0311/REPLACE-WITH-BANKING-REPO) | Digital banking application exploring banking workflows and user-facing functionality. | Software Development |
 | 🌍 [My Portfolio](https://github.com/saitejaswini0311/My-Portfolio) | Personal portfolio showcasing technical projects and development work. | HTML, CSS, JavaScript |
 
 ---
@@ -192,7 +186,7 @@
 
 ## 📌 GitHub Highlights
 
-<!-- Snapshot: December 12, 2026. Update manually as your statistics change. -->
+<!-- Snapshot: December 12, 2026. Update manually as statistics change. -->
 
 | Metric | Count |
 |---|---:|
