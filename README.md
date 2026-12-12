@@ -48,7 +48,7 @@
 - 🌐 Exploring **Edge Computing, IoT, Cloud Computing, and intelligent resource management**.
 - 📚 Strengthening problem-solving skills through **Data Structures and Algorithms**.
 - ☁️ Familiar with **Git, GitHub, Vercel, and application deployment**.
-- 🎯 Aspiring **Software Engineer | Full Stack Developer **.
+- 🎯 Aspiring Software Engineer , Full Stack Developer .
 
 ---
 
