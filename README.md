@@ -17,12 +17,15 @@
 <a href="https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/">
 <img src="https://img.shields.io/badge/LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="mailto:edarasaitejaswini@gmail.com">
 <img src="https://img.shields.io/badge/Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
 <a href="https://github.com/saitejaswini0311">
 <img src="https://img.shields.io/badge/GitHub-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://leetcode.com/u/Tejaswini_edara/">
 <img src="https://img.shields.io/badge/LeetCode-FF1493?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
 </a>
@@ -35,7 +38,7 @@
 
 - 🎓 Computer Science undergraduate at **SRM University, Andhra Pradesh (2023–2027)**.
 - 💻 Passionate about **Software Engineering, Artificial Intelligence, Machine Learning, and Full Stack Development**.
-- 🚀 Building web applications using **Python, Java, React.js, Flask, HTML, CSS, and JavaScript**.
+- 🚀 Building applications using **Python, Java, React.js, Flask, HTML, CSS, and JavaScript**.
 - 🔬 Worked on an **AI-Powered Multimodal Assistance Tool** integrating Speech-to-Text, translation, NLP, and LLMs.
 - 🌐 Exploring **Edge Computing, IoT, Cloud Computing, and intelligent resource management**.
 - 📚 Strengthening problem-solving skills through **Data Structures and Algorithms**.
@@ -55,7 +58,6 @@
 | 🛡️ Real-Time Intrusion Detection System | Security-focused application exploring the identification and monitoring of suspicious network activity. | Cybersecurity, Software Development |
 | 🏦 Rural Banking System | Digital banking application exploring banking workflows and user-facing functionality. | Software Development |
 | 🖥️ Multi-threaded Proxy Server | Networking application exploring concurrent client-server communication. | Computer Networks, Multithreading |
-| 📅 [Timetable Room Allotment System](https://github.com/saitejaswini0311/Timetable-Room-Allotment-System) | Academic project for organizing timetable and room allocation workflows. | Software Development |
 | 🌍 [My Portfolio](https://github.com/saitejaswini0311/My-Portfolio) | Personal portfolio showcasing technical projects and development work. | HTML, CSS, JavaScript |
 
 ---
@@ -126,6 +128,7 @@
   width="49%"
   alt="Top Languages by Repository"
 />
+
 <img
   src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saitejaswini0311&theme=radical"
   width="49%"
@@ -176,8 +179,6 @@
 
 <!-- Snapshot: December 12, 2026 -->
 
-<div align="center">
-
 | Difficulty | Problems Solved |
 |---|---:|
 | 🟢 Easy | 37 |
@@ -185,25 +186,19 @@
 | 🔴 Hard | 5 |
 | **Total** | **72** |
 
-**LeetCode:** [Tejaswini_edara](https://leetcode.com/u/Tejaswini_edara/)
-
-</div>
+**LeetCode Profile:** [Tejaswini_edara](https://leetcode.com/u/Tejaswini_edara/)
 
 ---
 
 ## 📌 GitHub Highlights
 
-<!-- Snapshot: December 12, 2026. Update manually. -->
-
-<div align="center">
+<!-- Snapshot: December 12, 2026. Update manually as your statistics change. -->
 
 | Metric | Count |
 |---|---:|
 | 📁 GitHub Repositories | 18 |
 | 🟩 Contributions in the Last Year | 74 |
 | 💻 LeetCode Problems Solved | 72 |
-
-</div>
 
 ---
 
