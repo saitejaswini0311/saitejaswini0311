@@ -13,7 +13,7 @@
 🎓 **B.Tech in Computer Science and Engineering (2023–2027)**  
 🏫 **SRM University, Andhra Pradesh**
 
-💡 Passionate about Artificial Intelligence, Software Engineering, Machine Learning, and Full Stack Development.
+💡 Passionate about Artificial Intelligence, Software Engineering and Full Stack Development.
 
 🌱 Exploring Java, Python, React.js, Flask, Spring Boot, Cloud Computing, and Data Structures & Algorithms.
 
