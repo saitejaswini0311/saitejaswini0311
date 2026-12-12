@@ -17,12 +17,15 @@
 <a href="https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/">
 <img src="https://img.shields.io/badge/LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 <a href="mailto:edarasaitejaswini@gmail.com">
 <img src="https://img.shields.io/badge/Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
+
 <a href="https://github.com/saitejaswini0311">
 <img src="https://img.shields.io/badge/GitHub-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
 <a href="https://leetcode.com/u/Tejaswini_edara/">
 <img src="https://img.shields.io/badge/LeetCode-FF1493?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
 </a>
@@ -48,10 +51,10 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| 🍽️ [Recipe Finder](https://github.com/saitejaswini0311/Recipe-Finder) | Full-stack recipe discovery application featuring recipe categories, user authentication, and favorites. [Live Demo](https://recipe-finder-rouge-xi.vercel.app) | Python, Flask, SQLite, HTML, CSS, JavaScript, Vercel |
-| 🩸 [Medicine & Blood Donation Finder](https://github.com/saitejaswini0311/medicine) | Web application helping users find blood donors, check availability, and manage donation requests. | JavaScript, Full Stack Development |
-| 🛡️ [Real-Time Intrusion Detection System](https://github.com/saitejaswini0311/REPLACE-WITH-INTRUSION-REPO) | Security-focused application for monitoring suspicious network activity and identifying potential threats. | Cybersecurity, Software Development |
-| 🏦 [Rural Banking System](https://github.com/saitejaswini0311/REPLACE-WITH-BANKING-REPO) | Digital banking application exploring banking workflows and user-facing functionality. | Software Development |
+| 🍽️ [Recipe Finder](https://github.com/saitejaswini0311/Recipe-Finder) | Full-stack recipe discovery application featuring recipe categories, user authentication, and favorites. [🚀 Live Demo](https://recipe-finder-rouge-xi.vercel.app/) | Python, Flask, SQLite, HTML, CSS, JavaScript, Vercel |
+| 🩸 [Medicine & Blood Donation Finder](https://github.com/saitejaswini0311/medicine) | Web application helping users find blood donors, check availability, and manage donation requests. [🚀 Live Demo](https://medicine-teju.vercel.app/) | JavaScript, Full Stack Development |
+| 🛡️ [Real-Time Intrusion Detection System](https://github.com/saitejaswini0311/real-time-intrusion-detection-system) | Security-focused application for monitoring suspicious network activity and identifying potential threats. [🚀 Live Demo](https://real-time-intrusion-detection-syste-taupe.vercel.app/) | Cybersecurity, Software Development |
+| 🏦 [Rural Banking System](https://github.com/saitejaswini0311/rural-banking-system) | Digital banking application exploring banking workflows and user-facing functionality. [🚀 Live Demo](https://rural-banking-system.vercel.app/) | Software Development |
 | 🌍 [My Portfolio](https://github.com/saitejaswini0311/My-Portfolio) | Personal portfolio showcasing technical projects and development work. | HTML, CSS, JavaScript |
 
 ---
