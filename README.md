@@ -1,17 +1,39 @@
 
 <div align="center">
 
-# 👋 Hi, I'm EDARA SAI TEJASWINI
+# EDARA SAI TEJASWINI
 
-### 💻 Full Stack Developer
+<img
+  src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&height=60&lines=Full+Stack+Developer"
+  alt="Full Stack Developer Typing Animation"
+/>
 
-🎓 B.Tech Computer Science & Engineering | SRM AP University | 2027
+<br/>
 
-Passionate about Software Development, Full Stack Engineering, and AI-powered applications.
+🎓 **B.Tech in Computer Science and Engineering (2023–2027)**  
+🏫 **SRM University, Andhra Pradesh**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1E3A5F?style=for-the-badge&logo=vercel&logoColor=white)](https://tejaswini-portfolio-coral.vercel.app)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Tejaswini_edara/)
+💡 Passionate about Artificial Intelligence, Software Engineering, Machine Learning, and Full Stack Development.
+
+🌱 Exploring Java, Python, React.js, Flask, Spring Boot, Cloud Computing, and Data Structures & Algorithms.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/">
+<img src="https://img.shields.io/badge/LinkedIn-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:edarasaitejaswini@gmail.com">
+<img src="https://img.shields.io/badge/Email-FF1493?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/saitejaswini0311">
+<img src="https://img.shields.io/badge/GitHub-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://leetcode.com/u/Tejaswini_edara/">
+<img src="https://img.shields.io/badge/LeetCode-FF1493?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+</a>
 
 </div>
 
@@ -19,80 +41,73 @@ Passionate about Software Development, Full Stack Engineering, and AI-powered ap
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science undergraduate at SRM AP University
-- 💻 Interested in Full Stack Development and Software Engineering
-- 🌱 Learning advanced Java, React.js, and backend development
-- 🤖 Interested in AI-powered applications and real-world problem solving
-- 🚀 Building practical applications using modern technologies
-
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Web Development**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Databases & Tools**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+- 🎓 Computer Science undergraduate at **SRM University, Andhra Pradesh (2023–2027)**.
+- 💻 Passionate about **Software Engineering, Artificial Intelligence, Machine Learning, and Full Stack Development**.
+- 🚀 Building applications using **Python, Java, React.js, Flask, HTML, CSS, and JavaScript**.
+- 🔬 Worked on an **AI-Powered Multimodal Assistance Tool** integrating Speech-to-Text, translation, NLP, and LLMs.
+- 🌐 Exploring **Edge Computing, IoT, Cloud Computing, and intelligent resource management**.
+- 📚 Strengthening problem-solving skills through **Data Structures and Algorithms**.
+- ☁️ Familiar with **Git, GitHub, Vercel, and application deployment**.
+- 🎯 Aspiring **Software Engineer | Full Stack Developer | AI Engineer**.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🔐 Real-Time Intrusion Detection System
-- Built a Python-based network traffic monitoring application.
-- Implemented suspicious activity detection, logging, and alerts.
+| Project | Description | Tech |
+|---|---|---|
+| 🍽️ [Recipe Finder](https://github.com/saitejaswini0311/Recipe-Finder) | Full-stack recipe discovery application featuring recipe categories, user authentication, and favorites. [🚀 Live Demo](https://recipe-finder-rouge-xi.vercel.app/) | Python, Flask, SQLite, HTML, CSS, JavaScript, Vercel |
+| 🩸 [Medicine & Blood Donation Finder](https://github.com/saitejaswini0311/medicine) | Web application helping users find blood donors, check availability, and manage donation requests. [🚀 Live Demo](https://medicine-teju.vercel.app/) | JavaScript, Full Stack Development |
+| 🛡️ [Real-Time Intrusion Detection System](https://github.com/saitejaswini0311/real-time-intrusion-detection-system) | Security-focused application for monitoring suspicious network activity and identifying potential threats. [🚀 Live Demo](https://real-time-intrusion-detection-syste-taupe.vercel.app/) | Cybersecurity, Software Development |
+| 🏦 [Rural Banking System](https://github.com/saitejaswini0311/rural-banking-system) | Digital banking application exploring banking workflows and user-facing functionality. [🚀 Live Demo](https://rural-banking-system.vercel.app/) | Software Development |
+| 🌍 [My Portfolio](https://github.com/saitejaswini0311/My-Portfolio) | Personal portfolio showcasing technical projects, internships, skills, certifications, and development work. [🚀 Live Demo](https://tejaswini-portfolio-coral.vercel.app/) | React.js, Vite, CSS, Vercel |
 
-[View Project](https://github.com/saitejaswini0311/real-time-intrusion-detection-system)
+---
 
-### 🏦 Rural Banking System
-- Developed a full-stack banking application using MERN technologies.
-- Implemented account management, transactions, and loan-related features.
+## 🛠️ Tech Stack
 
-[View Project](https://github.com/saitejaswini0311/rural-banking-system)
+<div align="center">
 
-### 🍽️ Recipe Finder
-- Developed a responsive recipe management application using React.
-- Implemented recipe browsing, creation, updating, and deletion.
+### Languages
 
-[View Project](https://github.com/saitejaswini0311/Recipe-Finder)
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" alt="Python, Java, C, C++, JavaScript"/>
 
-### 🩸 Medicine & Blood Donation Finder
-- Built a full-stack application to support blood donor searches.
-- Implemented blood availability tracking and donation request management.
+### Frameworks and Libraries
 
-### 🌐 My Portfolio
-- Built a responsive personal portfolio using React and Vite.
-- Deployed the application using Vercel.
+<img src="https://skillicons.dev/icons?i=html,css,react,flask,spring,tailwind" alt="HTML, CSS, React, Flask, Spring Boot, Tailwind CSS"/>
 
-[Live Portfolio](https://tejaswini-portfolio-coral.vercel.app)
+### AI/ML and Data
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,mysql,mongodb,sqlite" alt="TensorFlow, PyTorch, MySQL, MongoDB, SQLite"/>
+
+### Cloud and Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, VS Code, Vercel, Postman"/>
+
+</div>
+
+---
+
+## 📚 Core Computer Science Skills
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- REST API Development
+- Software Engineering
+- Cloud and Edge Computing
+- Full Stack Web Development
+- Problem Solving
 
 ---
 
 ## 🏆 Certifications
 
-- SAP Generative AI Developer Certification — SAP
-- MongoDB Certified Associate Developer — MongoDB
-- Oracle Certified Professional: Java SE 17 Developer — Oracle
-- Full Stack Web Development Internship Completion — Edunet Foundation
+- 🍃 **MongoDB Certified Associate Developer** — MongoDB, Inc. | April 2026
+- 💻 **Full Stack Web Development Internship Certificate** — Edunet Foundation
+- ☕ **Oracle Certified Professional: Java SE 17 Developer** — Oracle
 
 ---
 
@@ -100,9 +115,35 @@ Passionate about Software Development, Full Stack Engineering, and AI-powered ap
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saitejaswini0311&show_icons=true&theme=default&hide_border=true)
+<a href="https://github.com/saitejaswini0311">
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saitejaswini0311&theme=radical"
+  width="100%"
+  alt="GitHub Profile Summary"
+/>
+</a>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=saitejaswini0311&layout=compact&theme=default&hide_border=true)
+<br/>
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saitejaswini0311&theme=radical"
+  width="49%"
+  alt="Top Languages by Repository"
+/>
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saitejaswini0311&theme=radical"
+  width="49%"
+  alt="Top Languages by Commit"
+/>
+
+<br/><br/>
+
+<img
+  src="https://streak-stats.demolab.com?user=saitejaswini0311&theme=radical&hide_border=true"
+  width="75%"
+  alt="GitHub Contribution Streak"
+/>
 
 </div>
 
@@ -112,28 +153,75 @@ Passionate about Software Development, Full Stack Engineering, and AI-powered ap
 
 <div align="center">
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Tejaswini_edara?theme=light&font=Inter)
+<a href="https://leetcode.com/u/Tejaswini_edara/">
+<img
+  src="https://leetcard.jacoblin.cool/Tejaswini_edara?theme=dark&font=Karma&ext=activity"
+  width="65%"
+  alt="LeetCode Statistics"
+/>
+</a>
 
 </div>
 
+### 🧩 Problem Solving Progress
+
+<!-- Snapshot: December 12, 2026 -->
+
+| Difficulty | Problems Solved |
+|---|---:|
+| 🟢 Easy | 37 |
+| 🟡 Medium | 30 |
+| 🔴 Hard | 5 |
+| **Total** | **72** |
+
+**LeetCode Profile:** [Tejaswini_edara](https://leetcode.com/u/Tejaswini_edara/)
+
 ---
 
-## 📬 Connect With Me
+## 📌 GitHub Highlights
 
-📧 Email: edarasaitejaswini@gmail.com
+<!-- Snapshot: December 12, 2026. Update manually as statistics change. -->
 
-💼 LinkedIn: https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/
-
-💻 GitHub: https://github.com/saitejaswini0311
-
-🌐 Portfolio: https://tejaswini-portfolio-coral.vercel.app
-
-🧩 LeetCode: https://leetcode.com/u/Tejaswini_edara/
+| Metric | Count |
+|---|---:|
+| 📁 GitHub Repositories | 18 |
+| 🟩 Contributions in the Last Year | 74 |
+| 💻 LeetCode Problems Solved | 72 |
 
 ---
+
+## 🤝 Connect With Me
 
 <div align="center">
 
-⭐ Thanks for visiting my GitHub profile!
+<a href="https://www.linkedin.com/in/edara-sai-tejaswini-b16b71290/">
+<img src="https://img.shields.io/badge/LINKEDIN-FF1493?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:edarasaitejaswini@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-FF1493?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/saitejaswini0311">
+<img src="https://img.shields.io/badge/GITHUB-FF1493?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://leetcode.com/u/Tejaswini_edara/">
+<img src="https://img.shields.io/badge/LEETCODE-FF1493?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+</a>
+
+<br/><br/>
+
+### ⭐ Thanks for visiting my GitHub profile!
+
+*Keep Learning • Keep Building • Keep Growing*
+
+<br/>
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:be93c5,100:7bc6cc&height=100&section=footer"
+  width="100%"
+  alt="Purple Blue Wave Footer"
+/>
 
 </div>
